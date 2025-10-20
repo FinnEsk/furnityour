@@ -503,6 +503,4 @@ MIT License - Feel free to use this for learning and building.
 - AI by [Replicate](https://replicate.com)
 - Styled with custom CSS (no framework dependencies!)
 
----
 
-**Built with ❤️ using the vibe coding methodology** - Get working software fast, iterate quickly, focus on the "why" not the "what".
